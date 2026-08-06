@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebTech Practice</title>
+  <link rel="stylesheet" href="/css/landingpage.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">WebTech Practice</div>
+      <nav class="nav-links">
+        <a href="#about-project" class="nav-box-btn">About</a>
+        <a href="#whats-included" class="nav-box-btn">Services</a>
+        <button id="themeToggleBtn" class="nav-box-btn">Theme</button>
+        <a href="login.html" class="nav-box-btn">Login</a>
+        <!-- FIXED PATH: Changed from any folder subpath directly back to standard root filename -->
+        <a href="signup.html" class="nav-btn-solid">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Hero Layout Container -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <div class="hero-left">
+        <h1>Launch your Web Tech practice site in minutes</h1>
+        <p class="hero-subtext">
+          A clean, modern starter template with Login, Signup, Dashboard, Profile and Logout pages using only HTML/CSS/JS and browser localStorage. Perfect for learning and practicing web development fundamentals.
+        </p>
+        <div class="hero-buttons">
+          <!-- FIXED PATH: Connects straight to root registration asset -->
+          <a href="signup.html" class="btn-cyan">Sign Up</a>
+          <a href="login.html" class="btn-text-link">I already have an account</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="showcase-carousel-card">
+          <div class="carousel-content">
+            <h3 id="carouselTitle">Complete Auth Flow</h3>
+            <p id="carouselDesc">Beautiful dark/light mode with smooth transitions, persisted across all pages and sessions.</p>
+          </div>
+          <div class="carousel-navigation">
+            <button id="prevBtn" class="arrow-btn" aria-label="Previous slide">&lt;</button>
+            <div class="slide-indicators-group">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <button id="nextBtn" class="arrow-btn" aria-label="Next slide">&gt;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Project Block (Connected to About Button) -->
+  <section id="about-project" class="about-section">
+    <div class="section-center-head">
+      <h2>About This Project</h2>
+      <p>This comprehensive template is designed for students and developers to practice modern web fundamentals—responsive layouts, accessible forms, client-side state management, and component architecture—without any frameworks or complex build processes.</p>
+    </div>
+    
+    <div class="vertical-bullet-stack">
+      <div class="stack-row-item">Single-file pages you can open directly in any modern browser</div>
+      <div class="stack-row-item">No installations, dependencies, or command line build processes required</div>
+      <div class="stack-row-item">Fully integrated client-side routing state emulation</div>
+      <div class="stack-row-item">Accessible form validations and dynamic error rendering hooks</div>
+      <div class="stack-row-item">Modular, standalone CSS styles avoiding framework bloat</div>
+      <div class="stack-row-item">Persistent dark mode state synced across global tabs via localStorage</div>
+    </div>
+  </section>
+
+  <!-- Grid Features Segment (Connected to Services Button) -->
+  <section id="whats-included" class="features-section">
+    <div class="section-center-head">
+      <h2>What's Included</h2>
+    </div>
+
+    <div class="features-card-grid">
+      <!-- Card 1 -->
+      <div class="feature-item-box">
+        <h4>Authentication Templates</h4>
+        <p>Beautiful login and signup forms with real-time validation, error handling, and seamless localStorage integration.</p>
+      </div>
+      <!-- Card 2 -->
+      <div class="feature-item-box">
+        <h4>User Profile Dashboard</h4>
+        <p>A protected view parsing and printing structural variables cleanly out of active local memory instances instantly.</p>
+      </div>
+      <!-- Card 3 -->
+      <div class="feature-item-box">
+        <h4>Security Controls</h4>
+        <p>Dedicated fields to manage session constraints, run password updates, and track current account states.</p>
+      </div>
+      <!-- Card 4 -->
+      <div class="feature-item-box">
+        <h4>Notification Hub</h4>
+        <p>Toggle switch preferences that write back immediately to keep structural component variables updated properly.</p>
+      </div>
+      <!-- Card 5 -->
+      <div class="feature-item-box">
+        <h4>Interactive FAQ System</h4>
+        <p>Built-in accordion structures built over semantic disclosure loops handling client inquiries automatically.</p>
+      </div>
+      <!-- Card 6 -->
+      <div class="feature-item-box">
+        <h4>Responsive Shell</h4>
+        <p>Fluid flex spaces shifting from comprehensive landscape layouts directly down into structural desktop blocks.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Structural Page Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-copy">&copy; 2025 WebTech Practice. Built for learning and growth.</div>
+      <nav class="footer-links">
+        <a href="#about-project" class="footer-box-btn">About</a>
+        <a href="#whats-included" class="footer-box-btn">Services</a>
+        <button id="footerThemeToggle" class="footer-box-btn">Theme</button>
+        <a href="login.html" class="footer-box-btn">Login</a>
+        <!-- FIXED PATH: Footer button connects straight to root registration asset -->
+        <a href="signup.html" class="nav-btn-solid">Sign Up</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/js/landingpage.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebTech Practice - Login</title>
+  <link rel="stylesheet" href="/css/login.css">
+</head>
+<body>
+
+  <!-- Main layout wrapper matching screen space constraints -->
+  <div class="login-wrapper">
+    
+    <!-- Central white card frame with top accent -->
+    <div class="login-card">
+      <div class="card-header">
+        <h2>Welcome Back</h2>
+        <p class="subtitle">Sign in to continue to your dashboard</p>
+      </div>
+
+      <!-- Live validation message display box -->
+      <div id="globalErrorAlert" class="global-error-box hidden"></div>
+
+      <!-- Login interactive form -->
+      <form id="loginForm" novalidate>
+        
+        <!-- Field 1: Email Address input layout -->
+        <div class="form-group">
+          <label for="emailInput">Email Address:</label>
+          <input 
+            type="email" 
+            id="emailInput" 
+            placeholder="Enter your email address"
+          >
+          <span id="emailError" class="field-error-msg"></span>
+        </div>
+
+        <!-- Field 2: Password field layout -->
+        <div class="form-group">
+          <label for="passwordInput">Password:</label>
+          <input 
+            type="password" 
+            id="passwordInput" 
+            placeholder="Enter your password"
+          >
+          <span class="field-hint-text">Password must be at least 6 characters long.</span>
+          <span id="passwordError" class="field-error-msg"></span>
+        </div>
+
+        <!-- Options row container -->
+       <div class="form-options-row">
+  <label class="remember-checkbox-label">
+    <input type="checkbox" id="rememberMeCheckbox" checked> 
+    <span class="label-text">Remember me for 30 days</span>
+  </label>
+  <a href="security.html" class="forgot-pass-link">Forgot password?</a>
+</div>
+
+        <!-- Primary teal execution button element (Type submit makes form clickable) -->
+        <button type="submit" id="submitLoginBtn" class="btn-login-submit">Sign In</button>
+      </form>
+
+      <!-- Footnote redirection options -->
+      <p class="signup-footer-redirect">
+        New to WebTech Practice? <a href="signup.html">Create an account</a>
+      </p>
+    </div>
+
+  </div>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>
