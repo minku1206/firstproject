@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebTech Practice - Help & Support</title>
+    <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-user-text-only">
+            <div class="avatar-badge" id="topAvatar">DU</div>
+            <div class="brand-user-meta">
+                <span class="meta-name" id="topName">Demo User</span>
+                <span class="meta-email" id="topEmail">demo@webtech.practice</span>
+            </div>
+        </div>
+
+        <nav class="nav-group">
+            <h3>DASHBOARD</h3>
+            <a href="overview.html" class="nav-item">Overview</a>
+            <a href="profile_setting.html" class="nav-item">Profile Settings</a>
+            <a href="security.html" class="nav-item">Security</a>
+            <a href="notification.html" class="nav-item">Notification</a>
+        </nav>
+
+        <nav class="nav-group">
+            <h3>QUICK ACTION</h3>
+            <a href="help_and_support.html" class="nav-item active">Help & Support</a>
+        </nav>
+
+        <nav class="nav-group account-group">
+            <h3>ACCOUNT</h3>
+            <button id="logoutBtn" class="nav-item logout-link-btn">Sign out</button>
+        </nav>
+    </aside>
+    
+    <main class="main-content">
+
+        <header class="global-top-navbar">
+            <h1>WebTech Practice Dashboard</h1>
+        </header>
+
+        <div class="overview-main-card">
+
+            <div class="welcome-section-header">
+                <h2>Help & Support</h2>
+            </div>
+
+            <!-- FAQ SECTION -->
+            <div class="quick-actions-section">
+
+                <div class="section-sub-heading-title">
+                    <h3>
+                        <span class="help-icon-accent">?</span> 
+                        Frequently Asked Questions
+                    </h3>
+                </div>
+
+                <!-- FAQ Item 1 -->
+                <div class="support-faq-box">
+                    <h4>How do I update my profile?</h4>
+                    <p>Click on "Profile Settings" in the sidebar to edit your personal information, address, and other details.</p>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="support-faq-box">
+                    <h4>Is my data secure?</h4>
+                    <p>This is a demo application that stores data in your browser's localStorage. In a production app, data would be encrypted and stored securely on servers.</p>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="support-faq-box">
+                    <h4>How do I change my password?</h4>
+                    <p>Go to "Security" in the sidebar, enter your current password, then set and confirm your new password.</p>
+                </div>
+
+            </div>
+
+            <!-- CONTACT SECTION -->
+            <div class="quick-actions-section contact-top-spacing">
+
+                <div class="section-sub-heading-title">
+                    <h3>
+                        <span class="help-icon-accent-phone">📞</span> 
+                        Contact Support
+                    </h3>
+                </div>
+
+                <p class="activity-intro">
+                    This is a demonstration application for learning web development. In a real application, you would find contact information and support options here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="/js/help_and_support.js"></script>
+
+</body>
+</html>

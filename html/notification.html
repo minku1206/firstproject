@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebTech Practice - Notifications</title>
+
+    <link rel="stylesheet" href="/css/dashboard.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="sidebar-user-text-only">
+            <div class="avatar-badge" id="topAvatar">DU</div>
+
+            <div class="brand-user-meta">
+                <span class="meta-name" id="topName">Demo User</span>
+                <span class="meta-email" id="topEmail">
+                    demo@webtech.practice
+                </span>
+            </div>
+        </div>
+
+        <nav class="nav-group">
+            <h3>DASHBOARD</h3>
+
+            <a href="overview.html" class="nav-item">Overview</a>
+
+            <a href="profile_setting.html" class="nav-item">
+                Profile Settings
+            </a>
+
+            <a href="security.html" class="nav-item">
+                Security
+            </a>
+
+            <a href="notification.html" class="nav-item active">
+                Notifications
+            </a>
+        </nav>
+
+        <nav class="nav-group">
+            <h3>QUICK ACTION</h3>
+
+            <a href="help_and_support.html" class="nav-item">
+                Help & Support
+            </a>
+        </nav>
+
+        <nav class="nav-group account-group">
+            <h3>ACCOUNT</h3>
+
+            <button class="nav-item logout-link-btn" id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Sign Out
+            </button>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <header class="global-top-navbar">
+            <h1>WebTech Practice Dashboard</h1>
+        </header>
+
+        <div class="overview-main-card">
+
+            <div class="welcome-section-header">
+
+                <h2>Notifications</h2>
+
+                <div class="notification-title-row">
+
+                    <i class="fa-solid fa-bell notification-heading-icon"></i>
+
+                    <span>Notification Preferences</span>
+
+                </div>
+
+                <p class="section-desc-text">
+
+                    Manage how and when you receive notifications about your account activity.
+
+                </p>
+
+            </div>
+
+            <!-- Notification Cards -->
+
+            <div class="notifications-selection-grid">
+
+                <!-- Email -->
+
+                <div class="notification-setting-card">
+
+                    <div class="card-top-icon mail-color">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                    </div>
+
+                    <h4>Email Notifications</h4>
+
+                    <p>
+                        Receive important updates via email.
+                    </p>
+
+                    <div class="notification-checkbox-toggle-row">
+
+                        <input
+                        type="checkbox"
+                        id="emailNotifications"
+                        checked>
+
+                        <label for="emailNotifications">
+
+                            Enable email notifications
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- Security -->
+
+                <div class="notification-setting-card">
+
+                    <div class="card-top-icon lock-color">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                    </div>
+
+                    <h4>Security Alerts</h4>
+
+                    <p>
+
+                        Get notified whenever security settings change.
+
+                    </p>
+
+                    <div class="notification-checkbox-toggle-row">
+
+                        <input
+                        type="checkbox"
+                        id="securityAlerts"
+                        checked>
+
+                        <label for="securityAlerts">
+
+                            Enable security alerts
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+          <!-- Recent Activity -->
+
+<div class="quick-actions-section">
+
+    <div class="notification-title-row recent-activity-heading">
+
+        <i class="fa-solid fa-clock-rotate-left notification-heading-icon"></i>
+
+        <h3>Recent Activity</h3>
+
+    </div>
+
+    <div class="history-activity-stream">
+
+        <div class="activity-card">
+
+            <div class="activity-icon-box">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+            </div>
+
+            <div class="activity-content">
+
+                <h4>Profile Updated</h4>
+
+                <p>Your profile information was successfully updated.</p>
+
+                <span class="activity-time">Today</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/js/notification.js"></script>
+
+</body>
+</html>

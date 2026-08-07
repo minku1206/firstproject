@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebTech Practice - Profile Settings</title>
+    <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+    
+    <aside class="sidebar">
+        <div class="sidebar-user-text-only">
+            <div class="avatar-badge" id="topAvatar">DU</div>
+            <div class="brand-user-meta">
+                <span class="meta-name" id="topName">Demo User</span>
+                <span class="meta-email" id="topEmail">demo@webtech.practice</span>
+            </div>
+        </div>
+
+        <nav class="nav-group">
+            <h3>DASHBOARD</h3>
+            <a href="overview.html" class="nav-item">Overview</a>
+            <a href="profile_setting.html" class="nav-item active">Profile Settings</a>
+            <a href="security.html" class="nav-item">Security</a>
+            <a href="notification.html" class="nav-item">Notification</a>
+        </nav>
+
+        <nav class="nav-group">
+            <h3>QUICK ACTION</h3>
+            <a href="help_and_support.html" class="nav-item">Help & Support</a>
+        </nav>
+
+        <nav class="nav-group account-group">
+            <h3>ACCOUNT</h3>
+            <button id="logoutBtn" class="nav-item logout-link-btn">Sign out</button>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        
+        <header class="global-top-navbar">
+            <h1>WebTech Practice Dashboard</h1>
+        </header>
+
+        <div class="overview-main-card">
+            
+            <div class="welcome-section-header">
+                <h2>Profile Settings</h2>
+            </div>
+
+            <form id="profileForm" novalidate autocomplete="off">
+                
+                <h3 class="form-section-heading">Personal Information</h3>
+                
+                <div class="input-row-flex-grid">
+                    <div class="form-input-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" placeholder="Enter your full name" value="Demo User">
+                    </div>
+                    <div class="form-input-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob">
+                    </div>
+                </div>
+
+                <div class="input-row-flex-grid">
+                    <div class="form-input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" value="demo@gmail.com" disabled>
+                    </div>
+                    <div class="form-input-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="enter your phone number">
+                    </div>
+                </div>
+                <h3 class="form-section-heading">Address Information</h3>
+                
+                <div class="form-input-group full-width-field">
+                    <label for="streetAddress">Street Address</label>
+                    <textarea id="streetAddress" rows="2" placeholder="Enter your complete address">Enter your complete address</textarea>
+                </div>
+
+                <div class="input-row-flex-grid">
+                    <div class="form-input-group">
+                        <label for="pinCode">PIN Code</label>
+                        <input type="text" id="pinCode" placeholder="enter your pin code">
+                    </div>
+                    <div class="form-input-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" placeholder="enter city name">
+                    </div>
+                </div>
+
+                <div class="input-row-flex-grid">
+                    <div class="form-input-group">
+                        <label for="country">Country</label>
+                        <input type="text" id="country" placeholder="enter country name">
+                    </div>
+                    <div class="form-input-group">
+                        <label for="github">GitHub Profile</label>
+                        <input type="url" id="github" value="https://github.com">
+                    </div>
+                </div>
+
+                <div class="profile-actions-footer">
+                    <button type="button" id="cancelChangesBtn" class="form-btn-secondary">Cancel changes</button>
+                    <button type="submit" id="saveChangesBtn" class="form-btn-primary">Save changes</button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="/js/profile_setting.js"></script>
+</body>
+</html>

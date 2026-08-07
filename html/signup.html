@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebTech Practice - Sign Up</title>
+  <link rel="stylesheet" href="/css/signup.css">
+</head>
+<body>
+
+  <!-- Main layout wrapper matching screen space constraints -->
+  <div class="signup-wrapper">
+    
+    <!-- Central white card frame with top accent -->
+    <div class="signup-card">
+      <div class="card-header">
+        <h2>Create your account</h2>
+        <p class="subtitle">Sign up to access the practice dashboard.</p>
+      </div>
+
+      <!-- Live validation message display box -->
+      <div id="globalErrorAlert" class="global-error-box hidden"></div>
+
+      <!-- Registration interactive form -->
+      <form id="signupForm" novalidate>
+        
+        <!-- Two-column row container for First & Last Name -->
+        <div class="form-row-2col">
+          <div class="form-group">
+            <label for="firstNameInput">First name:</label>
+            <input type="text" id="firstNameInput" placeholder="Enter First Name">
+            <span id="firstNameError" class="field-error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="lastNameInput">Last Name:</label>
+            <input type="text" id="lastNameInput" placeholder="Enter Last Name">
+            <span id="lastNameError" class="field-error-msg"></span>
+          </div>
+        </div>
+
+        <!-- Email Address input layout -->
+        <div class="form-group">
+          <label for="emailInput">Email Address:</label>
+          <input type="email" id="emailInput" placeholder="Enter your email address">
+          <span id="emailError" class="field-error-msg"></span>
+        </div>
+
+        <!-- Mockup layout: Both password inputs display duplicate First/Last Name placeholders inside UI -->
+        <div class="form-row-2col">
+          <div class="form-group">
+            <label for="passwordInput">Password:</label>
+            <input type="password" id="passwordInput" placeholder="Enter password">
+            <span id="passwordError" class="field-error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="confirmPasswordInput">Confirm Password:</label>
+            <input type="password" id="confirmPasswordInput" placeholder="Confirm password">
+            <span id="confirmPasswordError" class="field-error-msg"></span>
+          </div>
+        </div>
+
+        <!-- Hint text layout tracking single word wrapping rule constraints -->
+        <p class="field-hint-text">
+          Use at least 8 characters, with <br>letter & number
+        </p>
+
+        <!-- Terms and conditions checkbox segment -->
+        <div class="form-options-row">
+          <label class="terms-checkbox-label">
+            <input type="checkbox" id="termsCheckbox" checked> 
+            <span class="label-text">I agree to the Terms</span>
+          </label>
+        </div>
+
+        <!-- Primary teal execution button element -->
+        <button type="submit" id="submitSignupBtn" class="btn-signup-submit">Create Account</button>
+      </form>
+
+      <!-- Footnote redirection options -->
+      <p class="login-footer-redirect">
+        Already have account? <a href="./login.html">Sign in</a>
+      </p>
+    </div>
+
+  </div>
+
+  <script src="/js/signup.js"></script>
+</body>
+</html>
